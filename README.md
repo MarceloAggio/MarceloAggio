@@ -1,50 +1,44 @@
-# Olá, eu sou Marcelo N. Aggio! ✌️
+## Olá, eu sou Marcelo N. Aggio
 
-Sou formado em Técnico em Informática para Internet pelo Senac e Programador Web Java pelo Proa. Sou um entusiasta da programação web, buscando constantemente aprimorar minhas habilidades.
+# Atualmente atuo como Data Engineer no Itaú Unibanco, trabalhando com automações, Inteligência Artificial e pipelines de dados. Apaixonado por Python, Pandas, agentes inteligentes, clusterização, vetorização e soluções escaláveis de dados.
 
-## Experiência
+💻 Busco sempre aprender e aplicar novas tecnologias para resolver problemas reais com dados.
 
-### Desenvolvedor FullStack Jr
-**Comhub · Tempo integral**
-**jul de 2024 - dez de 2024 · 6 meses**
-São Paulo, São Paulo, Brasil · Presencial
+# 💼 Experiência
 
-Atuei no desenvolvimento de aplicações web utilizando Next.js e Node.js, com containerização em Docker. Fui responsável pela modelagem de APIs e pelo gerenciamento de bancos de dados MySQL, utilizando Prisma.js. Também integrei sistemas com as APIs do Trello, PipeDrive e Google Drive, além de desenvolver a interface de integração com o GOB. Realizei manutenção de códigos e integrações simples para a plataforma Zappy Contábil.
+**Data Engineer (Estágio) – Itaú Unibanco (jun 2025 – presente)**
+Desenvolvimento de pipelines de dados em Python, análise e transformação de grandes volumes de dados, criação de modelos de clusterização e vetorização, automação de processos com IA e integração de agentes inteligentes para otimização de tarefas.
 
-### Desenvolvedor FullStack Jr
-**RDS | Sell Out Expert · Tempo integral**
-**mai de 2024 - jun de 2024 · 2 meses**
-São Paulo, São Paulo, Brasil · Presencial
+**Desenvolvedor FullStack Jr – Comhub (jul 2024 – dez 2024)**
+Desenvolvimento de aplicações web com Next.js e Node.js, containerização em Docker, integração de APIs (Trello, PipeDrive, Google Drive) e gerenciamento de bancos MySQL via Prisma.js.
 
-Como Desenvolvedor Full Stack, criei soluções web robustas e dinâmicas, aproveitando tecnologias como MongoDB, ReactJS, Proxy e NodeJS. Atuei desde a concepção e arquitetura de sistemas até a implementação e manutenção de soluções escaláveis e de alto desempenho.
+**Desenvolvedor FullStack Jr – RDS | Sell Out Expert (mai 2024 – jun 2024)**
+Criação de soluções web escaláveis com MongoDB, ReactJS, NodeJS e Proxy, desde a concepção até a manutenção de sistemas de alto desempenho.
 
-### Desenvolvedor Fullstack
-**AfroGlow · Tempo integral**
-**ago de 2023 - mai de 2024 · 10 meses**
-São Paulo, Brasil · Presencial
+**Gestor de Backend / Desenvolvedor FullStack – AfroGlow (ago 2023 – mai 2024)**
+Liderança de equipe de backend, arquitetura de sistemas em Java, Spring Boot, ReactJS e AWS. Co-fundador focado em soluções escaláveis e deploys em nuvem.
 
-Fui Gestor de Backend na AfroGlow, liderando a equipe desde a modelagem com UML até o deploy na AWS. Trabalhei com Java, Spring Boot, ReactJS e AWS, criando soluções escaláveis e de alto impacto. Como co-fundador, foquei na arquitetura de sistemas e na gestão do ciclo de desenvolvimento.
+**Estagiário de TI – Assessoria Grupo Talentos (fev 2024 – abr 2024)**
+Suporte técnico, manutenção de equipamentos e resolução de problemas técnicos de forma eficiente e colaborativa.
 
-### Estagiário de TI
-**Assessoria Grupo Talentos · Estágio**
-**fev de 2024 - abr de 2024 · 3 meses**
-São Paulo, São Paulo, Brasil · Presencial
+# 🎓 Formação
 
-Estagiário de TI com experiência dinâmica em Help Desk, suporte técnico e manutenção de equipamentos. Proficiente em resolver problemas técnicos de forma eficiente e colaborativa, garantindo o funcionamento contínuo das operações.
+**Bacharelado em Tecnologia da Informação – Impacta Tecnologia (2024 – 2028)**
+Ênfase em Gestão de Projetos, Automação, Desenvolvimento de Sistemas e Empreendedorismo.
 
-## Formação Acadêmica
+**Programador Web Java – Instituto PROA (ago 2023 – dez 2023)**
+Projetos em Java, Spring Boot, ReactJS, lógica de programação e metodologias ágeis.
 
-### Bacharelado, Tecnologia da Informação
-**Impacta Tecnologia**
-**jan de 2024 - dez de 2028**
+**Desenvolvimento Full Stack e IA – Rocketseat (ago 2024 – set 2025)**
+Formação prática em Python (backend, automação e fundamentos para IA), Inteligência Artificial (machine learning e integração com aplicações) e Node.js (APIs robustas, Express, arquitetura escalável e bancos de dados). Contato com diversas stacks e ferramentas, com foco em performance, escalabilidade e boas práticas.
 
-O curso é alinhado às Diretrizes Curriculares Nacionais (DCN) do MEC, formando profissionais em Sistemas de Informação, com ênfase em Gestão de Projetos, Automação de Processos, Desenvolvimento de Sistemas e Empreendedorismo.
+**Técnico em Informática para Internet – Senac São Paulo (jun 2022 – dez 2023)**
+Curso com foco em Front-end, Back-end e Mobile.
+Competências: Responsividade, CSS, Banco de dados, Desenvolvimento de front-end, Fluxogramas, Codificação de front-end, GitHub, Bootstrap, Figma, HTML, POO, Web Design Responsivo, Git BASH, UML, React Native, PHP, PhpMyAdmin, Postman API, Python.
 
-### Programação de Computadores - Geral
-**Instituto PROA**
-**ago de 2023 - dez de 2023**
+# 🛠 Tecnologias & Ferramentas
 
-Desenvolvi habilidades técnicas em Java, Spring Boot, ReactJS, modelagem de sistemas e lógica de programação. Trabalhei em equipe utilizando metodologias ágeis e apresentei um projeto de Demoday para mais de 200 pessoas, aprimorando competências técnicas e interpessoais.
+Python, Pandas, Machine Learning, IA, Clusterização, Vetorização, Node.js, Next.js, ReactJS, Docker, AWS Athena, AWS, MongoDB, MySQL.
 
 ## Me Encontre Online
 
