@@ -22,7 +22,6 @@ Sou **Software Engineer Jr no Itaú Unibanco**, onde entrei como estagiário de 
 - 🤖 **IA:** agentes inteligentes com RAG e MCP
 - 📊 **Dados:** análise exploratória, clusterização, séries temporais e painéis com Pandas, Prophet e Streamlit
 - 🌐 **Web:** aplicações com Next.js, React, Angular, Node.js e TypeScript
-- 🎓 **Formação:** Bacharelado em Tecnologia da Informação na Impacta (2024 – 2028)
 
 ## 🛠️ Tecnologias
 
@@ -72,56 +71,54 @@ O código desses projetos é privado. Os links abrem as versões publicadas.
 
 ## 💼 Experiência
 
-| Período | Cargo | Empresa |
+<table>
+<tr>
+<td width="30%" valign="top"><b>Itaú Unibanco</b><br /><sub>jun 2025 – presente</sub></td>
+<td width="70%" valign="top"><b>Software Engineer Jr</b> <sub>(antes, estágio em Platform Engineering)</sub><br /><sub>APIs serverless, análise de dados e agentes de IA</sub><br /><br /><img src="https://skillicons.dev/icons?i=aws,py,docker,angular" height="28" alt="AWS, Python, Docker e Angular" /></td>
+</tr>
+<tr>
+<td width="30%" valign="top"><b>Comhub</b><br /><sub>jul 2024 – dez 2024</sub></td>
+<td width="70%" valign="top"><b>Desenvolvedor Full Stack Jr</b><br /><sub>Aplicações web e integrações com Trello, Pipedrive e Google Drive</sub><br /><br /><img src="https://skillicons.dev/icons?i=nextjs,nodejs,mysql,prisma,docker" height="28" alt="Next.js, Node.js, MySQL, Prisma e Docker" /></td>
+</tr>
+<tr>
+<td width="30%" valign="top"><b>RDS | Sell Out Expert</b><br /><sub>mai 2024 – jun 2024</sub></td>
+<td width="70%" valign="top"><b>Desenvolvedor Full Stack Jr</b><br /><sub>Soluções web, da concepção à manutenção</sub><br /><br /><img src="https://skillicons.dev/icons?i=react,nodejs,mongodb" height="28" alt="React, Node.js e MongoDB" /></td>
+</tr>
+<tr>
+<td width="30%" valign="top"><b>Assessoria Grupo Talentos</b><br /><sub>fev 2024 – abr 2024</sub></td>
+<td width="70%" valign="top"><b>Estagiário de TI</b><br /><sub>Suporte técnico e manutenção de equipamentos</sub></td>
+</tr>
+<tr>
+<td width="30%" valign="top"><b>AfroGlow</b><br /><sub>ago 2023 – dez 2023</sub></td>
+<td width="70%" valign="top"><b>Cofundador e Gestor de Backend</b><br /><sub>Liderança do backend, da modelagem ao deploy na nuvem</sub><br /><br /><img src="https://skillicons.dev/icons?i=java,spring,react,aws" height="28" alt="Java, Spring Boot, React e AWS" /></td>
+</tr>
+</table>
+
+Mais detalhes no [LinkedIn](https://www.linkedin.com/in/marceloaggiodev/).
+
+## 🎓 Formação
+
+| Curso | Instituição | Período |
 | :-- | :-- | :-- |
-| dez 2026 – presente | **Software Engineer Jr** | Itaú Unibanco |
-| jun 2025 – dez 2026 | **Platform Engineer (Estágio)** | Itaú Unibanco |
-| jul 2024 – dez 2024 | **Desenvolvedor Full Stack Jr** | Comhub |
-| mai 2024 – jun 2024 | **Desenvolvedor Full Stack Jr** | RDS \| Sell Out Expert |
-| fev 2024 – abr 2024 | **Estagiário de TI** | Assessoria Grupo Talentos |
-| ago 2023 – dez 2023 | **Cofundador, Gestor de Backend e Full Stack** | AfroGlow |
+| **Bacharelado em Tecnologia da Informação** | Impacta | 2024 – 2028 |
+| **Full Stack e IA** | Rocketseat | 2024 – 2025 |
+| **Técnico em Informática para Internet** | Senac São Paulo | 2022 – 2023 |
+| **Programador Web Java** | Instituto PROA | 2023 |
 
-<details>
-<summary><b>Ver o que fiz em cada experiência</b></summary>
-
-<br />
-
-**Itaú Unibanco (estágio em Platform Engineering):**
-
-- Desenvolvimento e manutenção de soluções serverless com AWS Lambda, inclusive em containers, integradas ao API Gateway
-- Integração com APIs externas, como a do Datadog, para consumo e análise de métricas de performance
-- Algoritmos de análise de dados com Transformada Rápida de Fourier (FFT), clusterização e coeficiente de variação
-- Análise exploratória com Pandas, previsão de séries temporais com Prophet e painéis interativos com Streamlit
-- Agentes de IA com RAG e MCP, e interfaces web com Angular
-
-**Comhub:** desenvolvimento de aplicações web com Next.js e Node.js, containerização com Docker, modelagem de APIs, integrações com Trello, Pipedrive e Google Drive, e gerenciamento de bancos MySQL com Prisma. Também fiz manutenção e integrações na plataforma Zappy Contábil.
-
-**RDS | Sell Out Expert:** criação de soluções web com MongoDB, React e Node.js, da concepção à manutenção.
-
-**Assessoria Grupo Talentos:** suporte técnico, manutenção de equipamentos e resolução de problemas.
-
-**AfroGlow:** liderança da equipe de backend, da modelagem em UML ao deploy na AWS, com Java, Spring Boot e React.
-
-</details>
-
-<details>
-<summary><b>Ver formação e certificados</b></summary>
-
-<br />
-
-- **Bacharelado em Tecnologia da Informação**, Impacta Tecnologia (2024 – 2028)
-- **Cursos Full Stack e IA**, Rocketseat (ago 2024 – set 2025): Python, Inteligência Artificial e Node.js
-- **Técnico em Informática para Internet**, Senac São Paulo (jun 2022 – dez 2023)
-- **Programador Web Java**, Instituto PROA (ago 2023 – dez 2023)
-- **Curso de idiomas**, Times Idiomas (jun 2025 – jan 2027)
-
-**Certificados:** Practitioner - Generative AI, Practitioner - API OWNER, Introduction to AI, Desenvolvedor Back-End e Desenvolvedor Mobile.
-
-</details>
+![Practitioner - Generative AI](https://img.shields.io/badge/Practitioner%20--%20Generative%20AI-2C7DA0?style=flat-square)
+![Practitioner - API OWNER](https://img.shields.io/badge/Practitioner%20--%20API%20OWNER-2C7DA0?style=flat-square)
+![Introduction to AI](https://img.shields.io/badge/Introduction%20to%20AI-2C7DA0?style=flat-square)
+![Desenvolvedor Back-End](https://img.shields.io/badge/Desenvolvedor%20Back--End-2C7DA0?style=flat-square)
+![Desenvolvedor Mobile](https://img.shields.io/badge/Desenvolvedor%20Mobile-2C7DA0?style=flat-square)
 
 ## 📈 GitHub
 
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarceloAggio/MarceloAggio/output/galaga-contribution-graph-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/MarceloAggio/MarceloAggio/output/galaga-contribution-graph.svg" alt="Nave de Galaga atirando no meu gráfico de contribuições" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MarceloAggio&theme=tokyonight" />
