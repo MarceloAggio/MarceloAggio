@@ -108,9 +108,10 @@ Mais detalhes no [LinkedIn](https://www.linkedin.com/in/marceloaggiodev/).
 ### Certificados
 
 <p>
-  <img src="assets/badge-generative.png" height="150" alt="Practitioner em Generative AI, Itaú e iox" />
-  <img src="assets/badge-quantum.png" height="150" alt="Practitioner em Quantum Computing, Itaú e iox" />
-  <img src="assets/badge-arquitetura.png" height="150" alt="Foundation em Arquitetura de Soluções, Itaú e iox" />
+  <img src="assets/badge-generative.png" height="135" alt="Practitioner em Generative AI, Itaú e iox" />
+  <img src="assets/badge-data-analytics.png" height="135" alt="Practitioner em D&amp;A Foundation, Itaú e iox" />
+  <img src="assets/badge-quantum.png" height="135" alt="Practitioner em Quantum Computing, Itaú e iox" />
+  <img src="assets/badge-arquitetura.png" height="135" alt="Foundation em Arquitetura de Soluções, Itaú e iox" />
 </p>
 
 ![Practitioner - API OWNER](https://img.shields.io/badge/Practitioner%20--%20API%20OWNER-2C7DA0?style=flat-square)
