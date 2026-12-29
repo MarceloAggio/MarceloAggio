@@ -1,72 +1,104 @@
-# 👋 Olá, eu sou Marcelo N. Aggio
+<div align="center">
 
-Atualmente atuo como **Data Engineer no Itaú Unibanco**, trabalhando com **automações, Inteligência Artificial e pipelines de dados**.  
-Apaixonado por **Python**, **Pandas**, **agentes inteligentes**, **clusterização**, **vetorização** e soluções escaláveis de dados.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C7DA0&height=200&section=header&text=Marcelo%20Aggio&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Data%20Engineering%20%E2%80%A2%20IA%20%E2%80%A2%20Full%20Stack&descSize=18&descAlignY=58" alt="Marcelo Aggio: Data Engineering, IA e Full Stack" />
 
-💻 **Busco sempre aprender e aplicar novas tecnologias para resolver problemas reais com dados.**
+<a href="https://www.linkedin.com/in/marceloaggiodev/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=2C7DA0&center=true&vCenter=true&width=620&lines=Data+Engineer+Intern+no+Ita%C3%BA+Unibanco;Pipelines+de+dados+com+Python+e+Pandas;Automa%C3%A7%C3%A3o+com+IA+e+agentes+inteligentes;Aplica%C3%A7%C3%B5es+web+com+Next.js+e+Node.js" alt="Data Engineer Intern no Itaú Unibanco" />
+</a>
 
----
+<br />
 
-## 🛠 Tecnologias & Ferramentas
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/marceloaggiodev/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marceloaggio10@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dev_aggio/)
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/-ML-F7931E?style=flat-square)
-![IA](https://img.shields.io/badge/-AI-FF6F61?style=flat-square)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=white)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+</div>
 
----
+## 👋 Sobre mim
+
+Sou estagiário de **Engenharia de Dados no Itaú Unibanco**, onde trabalho com pipelines de dados, automações e Inteligência Artificial. Antes disso, atuei como desenvolvedor full stack, e continuo criando aplicações web do banco de dados à interface.
+
+- 📊 **Dados:** pipelines em Python, análise e transformação de grandes volumes, clusterização e vetorização
+- 🤖 **IA:** automação de processos e integração de agentes inteligentes
+- 🌐 **Web:** aplicações com Next.js, React, Node.js e TypeScript
+- 🎓 **Formação:** Bacharelado em Tecnologia da Informação na Impacta (2024 – 2028)
+
+## 🛠️ Tecnologias
+
+| Área | Ferramentas |
+| :-- | :-- |
+| **Dados e backend** | <img src="https://skillicons.dev/icons?i=py,fastapi,nodejs,express,java,spring" height="40" alt="Python, FastAPI, Node.js, Express, Java e Spring" /> |
+| **Frontend e mobile** | <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,angular,tailwind" height="40" alt="TypeScript, JavaScript, Next.js, React, React Native, Angular e Tailwind CSS" /> |
+| **Bancos de dados** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,prisma" height="40" alt="MySQL, MongoDB e Prisma" /> |
+| **Cloud e ferramentas** | <img src="https://skillicons.dev/icons?i=aws,terraform,docker,git,postman,figma" height="40" alt="AWS, Terraform, Docker, Git, Postman e Figma" /> |
+
+Também uso **Pandas**, **Streamlit** e **React Native**.
+
+## 🚀 Projetos em destaque
+
+| Projeto | O que é | Stack |
+| :-- | :-- | :-- |
+| [**encurtador-url**](https://github.com/MarceloAggio/encurtador-url) | Encurtador de URLs com contagem de cliques por link | React, TypeScript, Node.js, Prisma, MySQL, Docker |
+| [**sistema-login-python**](https://github.com/MarceloAggio/sistema-login-python) | API de cadastro e login com senha criptografada e autenticação JWT | Python, FastAPI, SQLAlchemy |
+| [**projects-python**](https://github.com/MarceloAggio/projects-python) | Consulta de CEPs em lote: versão sequencial e versão com `multiprocessing` | Python, BrasilAPI |
 
 ## 💼 Experiência
 
-- **Data Engineer (Estágio)** – Itaú Unibanco (jun 2025 – presente)  
-  Desenvolvimento de pipelines de dados em Python, análise e transformação de grandes volumes de dados, criação de modelos de clusterização e vetorização, automação de processos com IA e integração de agentes inteligentes.
+| Período | Cargo | Empresa |
+| :-- | :-- | :-- |
+| jun 2025 – presente | **Data Engineer (Estágio)** | Itaú Unibanco |
+| jul 2024 – dez 2024 | **Desenvolvedor Full Stack Jr** | Comhub |
+| mai 2024 – jun 2024 | **Desenvolvedor Full Stack Jr** | RDS \| Sell Out Expert |
+| fev 2024 – abr 2024 | **Estagiário de TI** | Assessoria Grupo Talentos |
+| ago 2023 – mai 2024 | **Cofundador, Gestor de Backend e Full Stack** | AfroGlow |
 
-- **Desenvolvedor FullStack Jr** – Comhub (jul 2024 – dez 2024)  
-  Desenvolvimento de aplicações web com Next.js e Node.js, containerização em Docker, integração de APIs (Trello, PipeDrive, Google Drive) e gerenciamento de bancos MySQL via Prisma.js.
+<details>
+<summary><b>Ver o que fiz em cada experiência</b></summary>
 
-- **Desenvolvedor FullStack Jr** – RDS | Sell Out Expert (mai 2024 – jun 2024)  
-  Criação de soluções web escaláveis com MongoDB, ReactJS, NodeJS e Proxy, desde a concepção até a manutenção de sistemas de alto desempenho.
+<br />
 
-- **Gestor de Backend / Desenvolvedor FullStack** – AfroGlow (ago 2023 – mai 2024)  
-  Liderança de equipe de backend, arquitetura de sistemas em Java, Spring Boot, ReactJS e AWS. Co-fundador focado em soluções escaláveis e deploys em nuvem.
+**Itaú Unibanco:** desenvolvimento de pipelines de dados em Python, análise e transformação de grandes volumes de dados, criação de modelos de clusterização e vetorização, automação de processos com IA e integração de agentes inteligentes.
 
-- **Estagiário de TI** – Assessoria Grupo Talentos (fev 2024 – abr 2024)  
-  Suporte técnico, manutenção de equipamentos e resolução de problemas técnicos de forma eficiente e colaborativa.
+**Comhub:** desenvolvimento de aplicações web com Next.js e Node.js, containerização com Docker, integração de APIs (Trello, Pipedrive e Google Drive) e gerenciamento de bancos MySQL com Prisma.
 
----
+**RDS | Sell Out Expert:** criação de soluções web com MongoDB, React e Node.js, da concepção à manutenção.
 
-## 🎓 Formação
+**Assessoria Grupo Talentos:** suporte técnico, manutenção de equipamentos e resolução de problemas.
 
-- **Bacharelado em Tecnologia da Informação** – Impacta Tecnologia (2024 – 2028)  
-- **Técnico em Informática para Internet** – Senac São Paulo (jun 2022 – dez 2023)  
-  Competências: Front-end, Back-end, Mobile, CSS, HTML, POO, React Native, PHP, Python, Banco de dados, GitHub, Figma, UML, Postman.  
-- **Programador Web Java** – Instituto PROA (ago 2023 – dez 2023)  
-- **Cursos Full Stack & IA** – Rocketseat (ago 2024 – set 2025)  
-  Python (backend e automação), Inteligência Artificial (ML e integração), Node.js (APIs robustas, Express e bancos de dados), boas práticas e escalabilidade.
+**AfroGlow:** liderança da equipe de backend, arquitetura de sistemas com Java, Spring Boot, React e AWS, e deploys em nuvem.
 
----
+</details>
 
-## 📈 GitHub Stats
+<details>
+<summary><b>Ver formação e cursos</b></summary>
 
-![Marcelo's GitHub stats](https://github-readme-stats.vercel.app/api?username=marceloaggio&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=marceloaggio&layout=compact&theme=radical)
+<br />
 
-## Me Encontre Online
+- **Bacharelado em Tecnologia da Informação**, Impacta Tecnologia (2024 – 2028)
+- **Cursos Full Stack e IA**, Rocketseat (ago 2024 – set 2025): Python, Inteligência Artificial e Node.js
+- **Técnico em Informática para Internet**, Senac São Paulo (jun 2022 – dez 2023)
+- **Programador Web Java**, Instituto PROA (ago 2023 – dez 2023)
 
-- [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marceloaggio10@gmail.com)
-- [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dev_aggio/)
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marceloaggiodev/)
+</details>
+
+## 📈 GitHub
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MarceloAggio&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MarceloAggio&theme=github" alt="Resumo de contribuições no GitHub" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MarceloAggio&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MarceloAggio&theme=github" alt="Linguagens por repositório" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MarceloAggio&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MarceloAggio&theme=github" alt="Linguagens por commit" />
+</picture>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C7DA0,50:203A43,100:0F2027&height=100&section=footer" alt="" />
+
+</div>
