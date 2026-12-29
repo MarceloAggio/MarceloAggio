@@ -105,7 +105,14 @@ Mais detalhes no [LinkedIn](https://www.linkedin.com/in/marceloaggiodev/).
 | **Técnico em Informática para Internet** | Senac São Paulo | 2022 – 2023 |
 | **Programador Web Java** | Instituto PROA | 2023 |
 
-![Practitioner - Generative AI](https://img.shields.io/badge/Practitioner%20--%20Generative%20AI-2C7DA0?style=flat-square)
+### Certificados
+
+<p>
+  <img src="assets/badge-generative.png" height="150" alt="Practitioner em Generative AI, Itaú e iox" />
+  <img src="assets/badge-quantum.png" height="150" alt="Practitioner em Quantum Computing, Itaú e iox" />
+  <img src="assets/badge-arquitetura.png" height="150" alt="Foundation em Arquitetura de Soluções, Itaú e iox" />
+</p>
+
 ![Practitioner - API OWNER](https://img.shields.io/badge/Practitioner%20--%20API%20OWNER-2C7DA0?style=flat-square)
 ![Introduction to AI](https://img.shields.io/badge/Introduction%20to%20AI-2C7DA0?style=flat-square)
 ![Desenvolvedor Back-End](https://img.shields.io/badge/Desenvolvedor%20Back--End-2C7DA0?style=flat-square)
