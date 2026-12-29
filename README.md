@@ -111,28 +111,23 @@ Mais detalhes no [LinkedIn](https://www.linkedin.com/in/marceloaggiodev/).
 ![Desenvolvedor Back-End](https://img.shields.io/badge/Desenvolvedor%20Back--End-2C7DA0?style=flat-square)
 ![Desenvolvedor Mobile](https://img.shields.io/badge/Desenvolvedor%20Mobile-2C7DA0?style=flat-square)
 
-## 📈 GitHub
+## 📈 Atividade no último ano
 
-<div align="center">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarceloAggio/MarceloAggio/output/activity-narrow-dark.svg" />
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/MarceloAggio/MarceloAggio/output/activity-narrow-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarceloAggio/MarceloAggio/output/activity-wide-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/MarceloAggio/MarceloAggio/output/activity-wide-light.svg" alt="Contribuições por mês e repositórios públicos por linguagem" />
+</picture>
+
+## 🎮 Minhas contribuições em modo Galaga
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MarceloAggio/MarceloAggio/output/galaga-contribution-graph-dark.svg" />
   <img width="100%" src="https://raw.githubusercontent.com/MarceloAggio/MarceloAggio/output/galaga-contribution-graph.svg" alt="Nave de Galaga atirando no meu gráfico de contribuições" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MarceloAggio&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MarceloAggio&theme=github" alt="Resumo de contribuições no GitHub" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MarceloAggio&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MarceloAggio&theme=github" alt="Linguagens por repositório" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MarceloAggio&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MarceloAggio&theme=github" alt="Linguagens por commit" />
-</picture>
+<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C7DA0,50:203A43,100:0F2027&height=100&section=footer" alt="" />
 
