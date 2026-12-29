@@ -1,4 +1,4 @@
-name: Galaga
+name: Atualizar perfil
 
 on:
   schedule:
@@ -7,8 +7,8 @@ on:
   push:
     branches: [main]
     paths:
-      - scripts/galaga.mjs
-      - .github/workflows/galaga.yml
+      - scripts/**
+      - .github/workflows/profile.yml
 
 permissions:
   contents: write
@@ -18,11 +18,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
 
@@ -30,7 +30,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -f query='query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount color contributionLevel}}}}}}' > calendar.json
+          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -F query=@scripts/profile.graphql > calendar.json
 
       - name: Gerar SVGs
         env:
@@ -38,6 +38,7 @@ jobs:
         run: |
           npm install --no-save --ignore-scripts pacman-contribution-graph@5.5.2
           node scripts/galaga.mjs
+          node scripts/activity.mjs
 
       - name: Publicar no branch output
         env:
@@ -46,5 +47,5 @@ jobs:
           cd dist
           git init -q -b output
           git add .
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "chore: update galaga"
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "chore: update profile images"
           git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
