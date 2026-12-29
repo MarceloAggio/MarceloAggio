@@ -37,11 +37,38 @@ Também uso **AWS Lambda**, **API Gateway**, **Pandas**, **Prophet**, **Streamli
 
 ## 🚀 Projetos em destaque
 
-| Projeto | O que é | Stack |
-| :-- | :-- | :-- |
-| [**encurtador-url**](https://github.com/MarceloAggio/encurtador-url) | Encurtador de URLs com contagem de cliques por link | React, TypeScript, Node.js, Prisma, MySQL, Docker |
-| [**sistema-login-python**](https://github.com/MarceloAggio/sistema-login-python) | API de cadastro e login com senha criptografada e autenticação JWT | Python, FastAPI, SQLAlchemy |
-| [**projects-python**](https://github.com/MarceloAggio/projects-python) | Consulta de CEPs em lote: versão sequencial e versão com `multiprocessing` | Python, BrasilAPI |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://playverse-mu.vercel.app"><img src="assets/playverse.jpg" width="100%" alt="Página inicial do Playverse" /></a>
+<h3><a href="https://playverse-mu.vercel.app">Playverse</a></h3>
+<p>Jogos no navegador, sem cadastro: Ludo, Sinapse, Cofre, 21, Poker e Truco com os amigos em salas online, além de Sudoku e Mosaico para jogar sozinho.</p>
+<p><sub><b>Stack:</b> Next.js, React</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://cristoteama.vercel.app"><img src="assets/cristo-te-ama.jpg" width="100%" alt="Página inicial do Cristo te ama" /></a>
+<h3><a href="https://cristoteama.vercel.app">Cristo te ama</a></h3>
+<p>Bíblia completa e gratuita, com referências cruzadas entre versículos, planos de leitura, estudos, devocionais e mapas.</p>
+<p><sub><b>Stack:</b> Next.js, TypeScript, PostgreSQL, Drizzle, Tailwind CSS</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.zafiry.com.br"><img src="assets/zafiry.jpg" width="100%" alt="Página inicial do Zafiry" /></a>
+<h3><a href="https://www.zafiry.com.br">Zafiry</a></h3>
+<p>Plataforma para criar bots de WhatsApp com IA sem escrever código, com foco em atendimento, agendamentos e vendas.</p>
+<p><sub><b>Stack:</b> Next.js, TypeScript, Tailwind CSS</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.especialnoivas.com.br"><img src="assets/especial-noivas.jpg" width="100%" alt="Página inicial do Especial Noivas" /></a>
+<h3><a href="https://www.especialnoivas.com.br">Especial Noivas</a></h3>
+<p>Site de uma empresa de música ao vivo para casamentos, com vídeos, depoimentos e pedido de orçamento.</p>
+<p><sub><b>Stack:</b> Next.js, React</sub></p>
+</td>
+</tr>
+</table>
+
+O código desses projetos é privado. Os links abrem as versões publicadas.
 
 ## 💼 Experiência
 
